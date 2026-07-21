@@ -1,0 +1,18 @@
+# Environment
+.env
+venv/
+
+# ChromaDB (rebuild from ingest)
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Your PDFs (usually too large/private)
+docs/
+
+# OS files
+.DS_Store
+Thumbs.db
